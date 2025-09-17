@@ -28,3 +28,9 @@ dovedata/archive/*
 
 # BellBoard data
 bbdata/*.csv
+
+
+# Package Locks
+bun.lock
+bun.lockb
+package-lock.json
